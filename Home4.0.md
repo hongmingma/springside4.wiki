@@ -13,8 +13,8 @@ SpringSide是以Spring Framework为核心的，Pragmatic风格的JavaEE应用参
 
 ## Complete Reference
 ###Web
-* [Spring MVC](wiki/Spring-MVC), [JSP/JSTL/Servlet](wiki/JSP)
-* [JQuery and plugins](wiki/JQuery), [Ajax](wiki/Ajax), [Twitter Bootstrap CSS](wiki/Twitter-Bootstrap)
+* [Spring MVC](Spring-MVC), [JSP/JSTL/Servlet](JSP)
+* [JQuery and plugins](JQuery), [Ajax](Ajax), [Twitter Bootstrap CSS](Twitter-Bootstrap)
 * [SiteMesh](wiki/SiteMesh), [YUICompressor](wiki/YUI-Compressor)
 
 ###WebService
