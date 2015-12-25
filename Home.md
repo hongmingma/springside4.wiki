@@ -2,7 +2,7 @@
 SpringSide是以Spring Framework为核心的，Pragmatic风格的JavaEE应用参考示例，是JavaEE世界中的主流技术选型，最佳实践的总结与演示。
 
 ## Important Resource
-* [SpringSide4.0文档](Home4.0)
+* [SpringSide4.0文档](Home4.0) 纳闷原来的文档去哪里的请戳这里！！
 * [江南白衣的博客](http://calvin1978.blogcn.com) 
 * [江南白衣的微博](http://www.weibo.com/calvin1978) 
 
